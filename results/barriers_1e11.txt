@@ -1,0 +1,15 @@
+barriers n in [1,100000000001) (n>=13): total 60042123
+decade [1e1,1e2): 21 barriers, last 98, cumulative 21
+decade [1e2,1e3): 58 barriers, last 984, cumulative 79
+decade [1e3,1e4): 195 barriers, last 9888, cumulative 274
+decade [1e4,1e5): 905 barriers, last 99930, cumulative 1179
+decade [1e5,1e6): 4755 barriers, last 999774, cumulative 5934
+decade [1e6,1e7): 26931 barriers, last 9998778, cumulative 32865
+decade [1e7,1e8): 167336 barriers, last 99998820, cumulative 200201
+decade [1e8,1e9): 1088392 barriers, last 999998424, cumulative 1288593
+decade [1e9,1e10): 7364958 barriers, last 9999998784, cumulative 8653551
+decade [1e10,1e11): 51388572 barriers, last 99999993294, cumulative 60042123
+largest gap between consecutive barriers: 36030 after 98622754500
+last barrier: 99999993294
+chunkhash=8a82e8fae1b62a05
+elapsed 1140 s
